@@ -1,0 +1,778 @@
+<html>
+  <head>
+    <title>Nx Cloud login</title>
+    <style>
+      *,
+      :before,
+      :after {
+        -webkit-text-size-adjust: 100%;
+        tab-size: 4;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          sans-serif,
+          'Apple Color Emoji',
+          'Segoe UI Emoji',
+          Segoe UI Symbol,
+          'Noto Color Emoji';
+        font-feature-settings: normal;
+        font-variation-settings: normal;
+        -webkit-tap-highlight-color: transparent;
+        line-height: inherit;
+        --tw-text-opacity: 1;
+        color: rgb(51 65 85 / var(--tw-text-opacity));
+        box-sizing: border-box;
+        border-width: 0;
+        border-style: solid;
+        --tw-border-spacing-x: 0;
+        --tw-border-spacing-y: 0;
+        --tw-translate-x: 0;
+        --tw-translate-y: 0;
+        --tw-rotate: 0;
+        --tw-skew-x: 0;
+        --tw-skew-y: 0;
+        --tw-scale-x: 1;
+        --tw-scale-y: 1;
+        --tw-pan-x: ;
+        --tw-pan-y: ;
+        --tw-pinch-zoom: ;
+        --tw-scroll-snap-strictness: proximity;
+        --tw-gradient-from-position: ;
+        --tw-gradient-via-position: ;
+        --tw-gradient-to-position: ;
+        --tw-ordinal: ;
+        --tw-slashed-zero: ;
+        --tw-numeric-figure: ;
+        --tw-numeric-spacing: ;
+        --tw-numeric-fraction: ;
+        --tw-ring-inset: ;
+        --tw-ring-offset-width: 0px;
+        --tw-ring-offset-color: #fff;
+        --tw-ring-color: rgb(59 130 246 / 0.5);
+        --tw-ring-offset-shadow: 0 0 #0000;
+        --tw-ring-shadow: 0 0 #0000;
+        --tw-shadow: 0 0 #0000;
+        --tw-shadow-colored: 0 0 #0000;
+        --tw-blur: ;
+        --tw-brightness: ;
+        --tw-contrast: ;
+        --tw-grayscale: ;
+        --tw-hue-rotate: ;
+        --tw-invert: ;
+        --tw-saturate: ;
+        --tw-sepia: ;
+        --tw-drop-shadow: ;
+        --tw-backdrop-blur: ;
+        --tw-backdrop-brightness: ;
+        --tw-backdrop-contrast: ;
+        --tw-backdrop-grayscale: ;
+        --tw-backdrop-hue-rotate: ;
+        --tw-backdrop-invert: ;
+        --tw-backdrop-opacity: ;
+        --tw-backdrop-saturate: ;
+        --tw-backdrop-sepia: ;
+        --tw-contain-size: ;
+        --tw-contain-layout: ;
+        --tw-contain-paint: ;
+        --tw-contain-style: ;
+        /*border-bottom-width: 1px;*/
+        --tw-border-opacity: 1;
+        border-color: rgb(226 232 240 / var(--tw-border-opacity));
+        --tw-bg-opacity: 1;
+        background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+      }
+      .mx-auto {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .mb-2 {
+        margin-bottom: 0.5rem;
+      }
+      .mt-20 {
+        margin-top: 5rem;
+      }
+      .flex {
+        display: flex;
+      }
+      .hidden {
+        display: none;
+      }
+      .h-14 {
+        height: 3.5rem;
+      }
+      .h-5 {
+        height: 1.25rem;
+      }
+      .h-6 {
+        height: 1.5rem;
+      }
+      .min-h-full {
+        min-height: 100%;
+      }
+      .w-5 {
+        width: 1.25rem;
+      }
+      .w-6 {
+        width: 1.5rem;
+      }
+      .w-auto {
+        width: auto;
+      }
+      .max-w-7xl {
+        max-width: 80rem;
+      }
+      .flex-shrink-0 {
+        flex-shrink: 0;
+      }
+      .flex-col {
+        flex-direction: column;
+      }
+      .items-start {
+        align-items: flex-start;
+      }
+      .items-center {
+        align-items: center;
+      }
+      .justify-center {
+        justify-content: center;
+      }
+      .justify-between {
+        justify-content: space-between;
+      }
+      .gap-4 {
+        gap: 1rem;
+      }
+      .gap-8 {
+        gap: 2rem;
+      }
+      .border-b {
+        border-bottom-width: 1px;
+      }
+      .border-t {
+        border-top-width: 1px;
+      }
+      .border-slate-100 {
+        --tw-border-opacity: 1;
+        border-color: rgb(241 245 249 / var(--tw-border-opacity));
+      }
+      .border-slate-200 {
+        --tw-border-opacity: 1;
+        border-color: rgb(226 232 240 / var(--tw-border-opacity));
+      }
+      .bg-white {
+        --tw-bg-opacity: 1;
+        background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+      }
+      .p-8 {
+        padding: 2rem;
+      }
+      .px-4 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      .px-40 {
+        padding-left: 10rem;
+        padding-right: 10rem;
+      }
+      .py-10 {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+      }
+      .text-2xl {
+        font-size: 1.5rem;
+        line-height: 2rem;
+      }
+      .text-xs {
+        font-size: 0.75rem;
+        line-height: 1rem;
+      }
+      .font-bold {
+        font-weight: 700;
+      }
+      .font-semibold {
+        font-weight: 600;
+      }
+      .italic {
+        font-style: italic;
+      }
+      .leading-7 {
+        line-height: 1.75rem;
+      }
+      .text-slate-400 {
+        --tw-text-opacity: 1;
+        color: rgb(148 163 184 / var(--tw-text-opacity));
+      }
+      .text-slate-700 {
+        --tw-text-opacity: 1;
+        color: rgb(51 65 85 / var(--tw-text-opacity));
+      }
+      .text-slate-900 {
+        --tw-text-opacity: 1;
+        color: rgb(15 23 42 / var(--tw-text-opacity));
+      }
+      .underline {
+        text-decoration-line: underline;
+      }
+      .opacity-50 {
+        opacity: 0.5;
+      }
+      .opacity-25 {
+        opacity: 0.3;
+      }
+      .transition {
+        transition-property: color, background-color, border-color,
+          text-decoration-color, fill, stroke, opacity, box-shadow, transform,
+          filter, backdrop-filter;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 0.15s;
+      }
+      body {
+        min-height: 100%;
+        height: 100%;
+      }
+      a {
+        color: inherit;
+        text-decoration: inherit;
+      }
+      .hover\:opacity-100:hover {
+        opacity: 1;
+      }
+      @media (min-width: 640px) {
+        .sm\:-my-px {
+          margin-top: -1px;
+          margin-bottom: -1px;
+        }
+        .sm\:ml-6 {
+          margin-left: 1.5rem;
+        }
+        .sm\:flex {
+          display: flex;
+        }
+        .sm\:truncate {
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+        .sm\:px-6 {
+          padding-left: 1.5rem;
+          padding-right: 1.5rem;
+        }
+        .sm\:text-3xl {
+          font-size: 1.875rem;
+          line-height: 2.25rem;
+        }
+        .sm\:tracking-tight {
+          letter-spacing: -0.025em;
+        }
+      }
+      @media (min-width: 768px) {
+        .md\:grid {
+          display: grid;
+        }
+        .md\:grid-cols-4 {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+        .md\:gap-4 {
+          gap: 1rem;
+        }
+        .md\:p-2 {
+          padding: 0.5rem;
+        }
+      }
+      @media (min-width: 1024px) {
+        .lg\:flex {
+          display: flex;
+        }
+        .lg\:px-8 {
+          padding-left: 2rem;
+          padding-right: 2rem;
+        }
+      }
+    </style>
+    <script>
+      function startCountdown() {
+        let countdownElement = document.getElementById('countdown');
+        let countdown = 5;
+
+        let interval = setInterval(function () {
+          countdownElement.innerHTML = countdown;
+          countdown--;
+
+          if (countdown < 0) {
+            clearInterval(interval);
+            window.location.href = '{{ redirectUrl }}'; // Replace with your redirect URL
+          }
+        }, 1000);
+      }
+    </script>
+  </head>
+  <body onload="startCountdown()">
+    <div class="min-h-full">
+      <nav class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex h-14 justify-between">
+            <div class="flex">
+              <div class="flex flex-shrink-0 items-center">
+                <a href="{{ nxCloudUrl }}">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Nx Cloud"
+                    class="h-6 w-6"
+                    viewBox="0 0 831 831"
+                    fill="none"
+                  >
+                    <defs>
+                      <clipPath id="nx-cloud-logo-nav-tile">
+                        <rect width="831" height="831" rx="193.761" />
+                      </clipPath>
+                      <linearGradient
+                        id="nx-cloud-logo-nav-base"
+                        x1="415.5"
+                        y1="126.312"
+                        x2="605.799"
+                        y2="759.534"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop stop-color="#FAFAFA" />
+                        <stop offset="1" stop-color="#F4F4F5" />
+                      </linearGradient>
+                      <radialGradient
+                        id="nx-cloud-logo-nav-tint0"
+                        cx="0"
+                        cy="0"
+                        r="1"
+                        gradientUnits="userSpaceOnUse"
+                        gradientTransform="translate(-142.932 -91.41) rotate(13.687) scale(667.28 881.377)"
+                      >
+                        <stop stop-color="#E6DAFF" />
+                        <stop
+                          offset="0.4"
+                          stop-color="#E6DAFF"
+                          stop-opacity="0.8"
+                        />
+                        <stop
+                          offset="1"
+                          stop-color="#E6DAFF"
+                          stop-opacity="0"
+                        />
+                      </radialGradient>
+                      <radialGradient
+                        id="nx-cloud-logo-nav-tint1"
+                        cx="0"
+                        cy="0"
+                        r="1"
+                        gradientUnits="userSpaceOnUse"
+                        gradientTransform="translate(811.887 521.868) rotate(-173.353) scale(222.542 293.945)"
+                      >
+                        <stop stop-color="#E6DAFF" />
+                        <stop
+                          offset="0.4"
+                          stop-color="#E6DAFF"
+                          stop-opacity="0.8"
+                        />
+                        <stop
+                          offset="1"
+                          stop-color="#E6DAFF"
+                          stop-opacity="0"
+                        />
+                      </radialGradient>
+                      <radialGradient
+                        id="nx-cloud-logo-nav-tint2"
+                        cx="0"
+                        cy="0"
+                        r="1"
+                        gradientUnits="userSpaceOnUse"
+                        gradientTransform="translate(852.606 831) rotate(-150.866) scale(312.356)"
+                      >
+                        <stop stop-color="#9FE4EC" />
+                        <stop
+                          offset="0.4"
+                          stop-color="#9FE4EC"
+                          stop-opacity="0.8"
+                        />
+                        <stop
+                          offset="1"
+                          stop-color="#9FE4EC"
+                          stop-opacity="0"
+                        />
+                      </radialGradient>
+                      <radialGradient
+                        id="nx-cloud-logo-nav-tint3"
+                        cx="0"
+                        cy="0"
+                        r="1"
+                        gradientUnits="userSpaceOnUse"
+                        gradientTransform="translate(-158.721 174.51) rotate(40.025) scale(277.809)"
+                      >
+                        <stop stop-color="#9FE4EC" />
+                        <stop
+                          offset="0.4"
+                          stop-color="#9FE4EC"
+                          stop-opacity="0.8"
+                        />
+                        <stop
+                          offset="1"
+                          stop-color="#9FE4EC"
+                          stop-opacity="0"
+                        />
+                      </radialGradient>
+                      <filter
+                        id="nx-cloud-logo-nav-shadow"
+                        x="-30%"
+                        y="-30%"
+                        width="160%"
+                        height="170%"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feGaussianBlur
+                          in="SourceAlpha"
+                          stdDeviation="15.9675"
+                        />
+                        <feOffset dy="6.93676" />
+                        <feComponentTransfer result="s0">
+                          <feFuncA type="linear" slope="0.25" />
+                        </feComponentTransfer>
+                        <feGaussianBlur
+                          in="SourceAlpha"
+                          stdDeviation="28.4644"
+                        />
+                        <feOffset dy="6.93676" />
+                        <feComponentTransfer result="s1">
+                          <feFuncA type="linear" slope="0.15" />
+                        </feComponentTransfer>
+                        <feGaussianBlur in="SourceAlpha" stdDeviation="0" />
+                        <feOffset dy="6.93676" />
+                        <feComponentTransfer result="s2">
+                          <feFuncA type="linear" slope="0.15" />
+                        </feComponentTransfer>
+                        <feMerge>
+                          <feMergeNode in="s0" />
+                          <feMergeNode in="s1" />
+                          <feMergeNode in="s2" />
+                          <feMergeNode in="SourceGraphic" />
+                        </feMerge>
+                      </filter>
+                    </defs>
+                    <g clip-path="url(#nx-cloud-logo-nav-tile)">
+                      <rect
+                        width="831"
+                        height="831"
+                        fill="url(#nx-cloud-logo-nav-base)"
+                      />
+                      <rect
+                        width="831"
+                        height="831"
+                        fill="url(#nx-cloud-logo-nav-tint0)"
+                      />
+                      <rect
+                        width="831"
+                        height="831"
+                        fill="url(#nx-cloud-logo-nav-tint1)"
+                      />
+                      <rect
+                        width="831"
+                        height="831"
+                        fill="url(#nx-cloud-logo-nav-tint2)"
+                      />
+                      <rect
+                        width="831"
+                        height="831"
+                        fill="url(#nx-cloud-logo-nav-tint3)"
+                      />
+
+                      <rect
+                        x="9"
+                        y="9"
+                        width="813"
+                        height="813"
+                        rx="184.761"
+                        stroke="#000"
+                        stroke-opacity="0.05"
+                        stroke-width="18"
+                      />
+                    </g>
+                    <g transform="translate(-30.9353 -15.9666)">
+                      <defs>
+                        <linearGradient
+                          id="nx-cloud-logo-nav-ink0"
+                          x1="0"
+                          y1="269.399"
+                          x2="0"
+                          y2="593.721"
+                          gradientUnits="userSpaceOnUse"
+                        >
+                          <stop stop-color="#404044" />
+                          <stop offset="1" stop-color="#0C0C0D" />
+                        </linearGradient>
+                      </defs>
+                      <g filter="url(#nx-cloud-logo-nav-shadow)">
+                        <path
+                          d="M462.912 269.4L534.204 269.4C539.84 269.4 544.059 274.569 542.933 280.093L491.271 533.637C484.146 568.603 453.406 593.721 417.738 593.721C388.065 593.721 361.179 576.228 349.143 549.093L293.515 423.672C290.031 415.818 278.55 416.959 276.678 425.345L240.649 586.75C239.74 590.824 236.127 593.72 231.955 593.72H160.661C155.028 593.72 150.809 588.555 151.931 583.032L203.418 329.619C210.537 294.579 241.334 269.4 277.073 269.4C306.786 269.4 333.71 286.913 345.768 314.082L401.515 439.7C405.003 447.558 416.492 446.408 418.354 438.014L454.215 276.381C455.12 272.303 458.736 269.4 462.912 269.4Z"
+                          fill="url(#nx-cloud-logo-nav-ink0)"
+                        />
+                        <path
+                          d="M617.52 431.456H573.663C566.178 431.456 562.03 422.78 566.728 416.949L615.401 356.541C618.017 353.294 618.033 348.666 615.438 345.401L566.53 283.858C561.889 278.018 566.046 269.399 573.503 269.399H615.756C618.457 269.399 621.013 270.625 622.704 272.733L645.814 301.549C649.375 305.989 656.127 305.997 659.698 301.565L682.941 272.718C684.632 270.619 687.182 269.399 689.877 269.399H732.141C739.599 269.399 743.755 278.018 739.114 283.858L690.206 345.401C687.612 348.666 687.627 353.294 690.244 356.541L738.917 416.949C743.615 422.78 739.467 431.456 731.982 431.456H688.125C685.409 431.456 682.842 430.216 681.152 428.09L659.795 401.216C656.229 396.728 649.416 396.728 645.849 401.216L624.493 428.09C622.803 430.216 620.235 431.456 617.52 431.456Z"
+                          fill="url(#nx-cloud-logo-nav-ink0)"
+                        />
+                      </g>
+                    </g>
+                  </svg>
+                </a>
+              </div>
+              <div class="hidden sm:-my-px sm:ml-6 sm:flex sm:space-x-8"></div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="py-10">
+        <div
+          class="mx-auto flex max-w-7xl flex-col items-start justify-center gap-2 px-40"
+        >
+          <h1
+            class="text-2xl leading-7 font-bold text-slate-900 sm:truncate sm:text-3xl sm:tracking-tight"
+          >
+            Nx Cloud Login
+          </h1>
+          <div>
+            <p class="mb-2">
+              You will be redirected to
+              <a class="font-semibold underline" href="{{ redirectUrl }}"
+                >Nx Cloud</a
+              >
+              in <span id="countdown">5</span> seconds.
+            </p>
+          </div>
+        </div>
+      </div>
+      <footer
+        class="mt-20 flex border-t border-slate-100 dark:border-slate-800"
+      >
+        <nav
+          role="menu"
+          aria-labelledby="bottom-navigation"
+          class="mx-auto flex w-auto max-w-7xl items-center px-4 text-slate-400 dark:text-slate-600"
+        >
+          <div class="flex items-center gap-4 p-8 opacity-50">
+            <a title="Nx Cloud" href="{{ nxCloudUrl }}">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Nx Cloud"
+                class="h-5 w-5"
+                viewBox="0 0 831 831"
+                fill="none"
+              >
+                <defs>
+                  <clipPath id="nx-cloud-logo-footer-tile">
+                    <rect width="831" height="831" rx="193.761" />
+                  </clipPath>
+                  <linearGradient
+                    id="nx-cloud-logo-footer-base"
+                    x1="415.5"
+                    y1="126.312"
+                    x2="605.799"
+                    y2="759.534"
+                    gradientUnits="userSpaceOnUse"
+                  >
+                    <stop stop-color="#FAFAFA" />
+                    <stop offset="1" stop-color="#F4F4F5" />
+                  </linearGradient>
+                  <radialGradient
+                    id="nx-cloud-logo-footer-tint0"
+                    cx="0"
+                    cy="0"
+                    r="1"
+                    gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(-142.932 -91.41) rotate(13.687) scale(667.28 881.377)"
+                  >
+                    <stop stop-color="#E6DAFF" />
+                    <stop
+                      offset="0.4"
+                      stop-color="#E6DAFF"
+                      stop-opacity="0.8"
+                    />
+                    <stop offset="1" stop-color="#E6DAFF" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient
+                    id="nx-cloud-logo-footer-tint1"
+                    cx="0"
+                    cy="0"
+                    r="1"
+                    gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(811.887 521.868) rotate(-173.353) scale(222.542 293.945)"
+                  >
+                    <stop stop-color="#E6DAFF" />
+                    <stop
+                      offset="0.4"
+                      stop-color="#E6DAFF"
+                      stop-opacity="0.8"
+                    />
+                    <stop offset="1" stop-color="#E6DAFF" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient
+                    id="nx-cloud-logo-footer-tint2"
+                    cx="0"
+                    cy="0"
+                    r="1"
+                    gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(852.606 831) rotate(-150.866) scale(312.356)"
+                  >
+                    <stop stop-color="#9FE4EC" />
+                    <stop
+                      offset="0.4"
+                      stop-color="#9FE4EC"
+                      stop-opacity="0.8"
+                    />
+                    <stop offset="1" stop-color="#9FE4EC" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient
+                    id="nx-cloud-logo-footer-tint3"
+                    cx="0"
+                    cy="0"
+                    r="1"
+                    gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(-158.721 174.51) rotate(40.025) scale(277.809)"
+                  >
+                    <stop stop-color="#9FE4EC" />
+                    <stop
+                      offset="0.4"
+                      stop-color="#9FE4EC"
+                      stop-opacity="0.8"
+                    />
+                    <stop offset="1" stop-color="#9FE4EC" stop-opacity="0" />
+                  </radialGradient>
+                  <filter
+                    id="nx-cloud-logo-footer-shadow"
+                    x="-30%"
+                    y="-30%"
+                    width="160%"
+                    height="170%"
+                    color-interpolation-filters="sRGB"
+                  >
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="15.9675" />
+                    <feOffset dy="6.93676" />
+                    <feComponentTransfer result="s0">
+                      <feFuncA type="linear" slope="0.25" />
+                    </feComponentTransfer>
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="28.4644" />
+                    <feOffset dy="6.93676" />
+                    <feComponentTransfer result="s1">
+                      <feFuncA type="linear" slope="0.15" />
+                    </feComponentTransfer>
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="0" />
+                    <feOffset dy="6.93676" />
+                    <feComponentTransfer result="s2">
+                      <feFuncA type="linear" slope="0.15" />
+                    </feComponentTransfer>
+                    <feMerge>
+                      <feMergeNode in="s0" />
+                      <feMergeNode in="s1" />
+                      <feMergeNode in="s2" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+                <g clip-path="url(#nx-cloud-logo-footer-tile)">
+                  <rect
+                    width="831"
+                    height="831"
+                    fill="url(#nx-cloud-logo-footer-base)"
+                  />
+                  <rect
+                    width="831"
+                    height="831"
+                    fill="url(#nx-cloud-logo-footer-tint0)"
+                  />
+                  <rect
+                    width="831"
+                    height="831"
+                    fill="url(#nx-cloud-logo-footer-tint1)"
+                  />
+                  <rect
+                    width="831"
+                    height="831"
+                    fill="url(#nx-cloud-logo-footer-tint2)"
+                  />
+                  <rect
+                    width="831"
+                    height="831"
+                    fill="url(#nx-cloud-logo-footer-tint3)"
+                  />
+
+                  <rect
+                    x="9"
+                    y="9"
+                    width="813"
+                    height="813"
+                    rx="184.761"
+                    stroke="#000"
+                    stroke-opacity="0.05"
+                    stroke-width="18"
+                  />
+                </g>
+                <g transform="translate(-30.9353 -15.9666)">
+                  <defs>
+                    <linearGradient
+                      id="nx-cloud-logo-footer-ink0"
+                      x1="0"
+                      y1="269.399"
+                      x2="0"
+                      y2="593.721"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#404044" />
+                      <stop offset="1" stop-color="#0C0C0D" />
+                    </linearGradient>
+                  </defs>
+                  <g filter="url(#nx-cloud-logo-footer-shadow)">
+                    <path
+                      d="M462.912 269.4L534.204 269.4C539.84 269.4 544.059 274.569 542.933 280.093L491.271 533.637C484.146 568.603 453.406 593.721 417.738 593.721C388.065 593.721 361.179 576.228 349.143 549.093L293.515 423.672C290.031 415.818 278.55 416.959 276.678 425.345L240.649 586.75C239.74 590.824 236.127 593.72 231.955 593.72H160.661C155.028 593.72 150.809 588.555 151.931 583.032L203.418 329.619C210.537 294.579 241.334 269.4 277.073 269.4C306.786 269.4 333.71 286.913 345.768 314.082L401.515 439.7C405.003 447.558 416.492 446.408 418.354 438.014L454.215 276.381C455.12 272.303 458.736 269.4 462.912 269.4Z"
+                      fill="url(#nx-cloud-logo-footer-ink0)"
+                    />
+                    <path
+                      d="M617.52 431.456H573.663C566.178 431.456 562.03 422.78 566.728 416.949L615.401 356.541C618.017 353.294 618.033 348.666 615.438 345.401L566.53 283.858C561.889 278.018 566.046 269.399 573.503 269.399H615.756C618.457 269.399 621.013 270.625 622.704 272.733L645.814 301.549C649.375 305.989 656.127 305.997 659.698 301.565L682.941 272.718C684.632 270.619 687.182 269.399 689.877 269.399H732.141C739.599 269.399 743.755 278.018 739.114 283.858L690.206 345.401C687.612 348.666 687.627 353.294 690.244 356.541L738.917 416.949C743.615 422.78 739.467 431.456 731.982 431.456H688.125C685.409 431.456 682.842 430.216 681.152 428.09L659.795 401.216C656.229 396.728 649.416 396.728 645.849 401.216L624.493 428.09C622.803 430.216 620.235 431.456 617.52 431.456Z"
+                      fill="url(#nx-cloud-logo-footer-ink0)"
+                    />
+                  </g>
+                </g>
+              </svg>
+            </a>
+            <p class="text-xs transition">&copy; 2024 - Nx Cloud</p>
+          </div>
+          <section
+            class="hidden gap-8 p-8 text-xs opacity-25 transition hover:opacity-100 md:grid md:grid-cols-4 md:gap-4 md:p-2 lg:flex"
+          >
+            <a href="https://nx.app/terms" title="Terms of Service"
+              >Terms of Service</a
+            ><a href="https://nx.app/privacy" title="Privacy Policy"
+              >Privacy Policy</a
+            ><a
+              href="https://status.nx.app"
+              title="Status"
+              target="_blank"
+              rel="noopener"
+              >Status</a
+            ><a
+              href="https://nx.dev/ci/intro/ci-with-nx?utm_source=nx.app"
+              title="Docs"
+              >Docs</a
+            ><a href="mailto:cloud-support@nrwl.io" title="Contact Nx Cloud"
+              >Contact Nx Cloud</a
+            ><a href="https://nx.dev/pricing?utm_source=nx.app" title="Pricing"
+              >Pricing</a
+            ><a href="https://nx.dev/company?utm_source=nx.app" title="Company"
+              >Company</a
+            ><a
+              href="https://twitter.com/nxdevtools"
+              title="@NxDevTools"
+              target="_blank"
+              rel="noopener"
+              >@NxDevTools</a
+            >
+          </section>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>
