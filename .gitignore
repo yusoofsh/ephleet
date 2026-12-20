@@ -52,3 +52,10 @@ Thumbs.db
 
 # Next.js
 .next
+
+# Nx
+/.nx/cache
+/.nx/workspace-data
+
+# Astro
+apps/docs/.astro

@@ -1,29 +1,13 @@
 {
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
-  "npmScope": "ephleet",
-  "affected": {
-    "defaultBase": "main"
-  },
-  "implicitDependencies": {
-    "package.json": {
-      "dependencies": "*",
-      "devDependencies": "*"
-    },
-    ".eslintrc.json": "*"
-  },
-  "tasksRunnerOptions": {
-    "default": {
-      "runner": "@nrwl/nx-cloud",
-      "options": {
-        "cacheableOperations": [
-          "build",
-          "lint",
-          "test",
-          "check"
-        ],
-        "accessToken": "NDA1MmExZDgtM2I0Mi00OTM0LWE2NjUtZDU3ZGY4ZTg2MWJjfHJlYWQtd3JpdGU="
-      }
-    }
+  "defaultBase": "main",
+  "namedInputs": {
+    "sharedGlobals": [
+      "{workspaceRoot}/package.json",
+      "{workspaceRoot}/.eslintrc.json",
+      "{workspaceRoot}/tsconfig.base.json",
+      "{workspaceRoot}/babel.config.json"
+    ]
   },
   "targetDefaults": {
     "build": {
@@ -33,21 +17,17 @@
     }
   },
   "generators": {
-    "@nrwl/react": {
+    "@nx/react": {
       "application": {
         "babel": true
       }
     },
-    "@nrwl/next": {
+    "@nx/next": {
       "application": {
         "style": "css",
         "linter": "eslint"
       }
     }
   },
-  "defaultProject": "web",
-  "plugins": [
-    "@nxtensions/astro",
-    "@nxrocks/nx-flutter"
-  ]
+  "defaultProject": "web"
 }
