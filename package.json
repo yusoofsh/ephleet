@@ -34,7 +34,7 @@
 		"@types/react-dom": "18.0.6",
 		"@typescript-eslint/eslint-plugin": "~5.36.2",
 		"@typescript-eslint/parser": "~5.36.2",
-		"astro": "^1.1.7",
+		"astro": "^7.4.7",
 		"autoprefixer": "10.4.8",
 		"babel-jest": "29.0.2",
 		"core-js": "^3.25.1",
@@ -68,7 +68,7 @@
 	},
 	"packageManager": "yarn@3.2.3",
 	"volta": {
-		"node": "16.17.0",
+		"node": "22.23.5",
 		"yarn": "1.22.19"
 	}
 }
