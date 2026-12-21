@@ -11,8 +11,8 @@
 	},
 	"dependencies": {
 		"@algolia/client-search": "^4.14.2",
-		"@astrojs/preact": "^1.1.0",
-		"@astrojs/react": "^1.1.1",
+		"@astrojs/preact": "^6.1.7",
+		"@astrojs/react": "^7.1.10",
 		"@docsearch/css": "^3.2.1",
 		"@docsearch/react": "^3.2.1",
 		"@nrwl/cli": "14.6.5",
@@ -37,6 +37,7 @@
 		"astro": "^7.4.7",
 		"autoprefixer": "10.4.8",
 		"babel-jest": "29.0.2",
+		"cookie": "^2.0.2",
 		"core-js": "^3.25.1",
 		"cypress": "^10.7.0",
 		"eslint": "~8.23.0",
