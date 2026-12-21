@@ -4,12 +4,12 @@
 	"sourceRoot": "apps/docs/src",
 	"targets": {
 		"build": {
-			"outputs": ["dist/apps/docs"],
-			"executor": "@nxtensions/astro:build",
+			"outputs": ["{workspaceRoot}/dist/apps/docs"],
+			"executor": "@geekvetica/nx-astro:build",
 			"options": {}
 		},
 		"serve": {
-			"executor": "@nxtensions/astro:dev",
+			"executor": "@geekvetica/nx-astro:dev",
 			"options": {}
 		},
 		"preview": {
@@ -19,11 +19,11 @@
 					"projects": "self"
 				}
 			],
-			"executor": "@nxtensions/astro:preview",
+			"executor": "@geekvetica/nx-astro:preview",
 			"options": {}
 		},
 		"check": {
-			"executor": "@nxtensions/astro:check"
+			"executor": "@geekvetica/nx-astro:check"
 		}
 	},
 	"tags": []
